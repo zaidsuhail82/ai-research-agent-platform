@@ -1,19 +1,10 @@
-# Autonomous AI Research Agent Platform
+<p align="center">
+  <img src="assets/banner.svg" alt="AI Research Agent Platform. A team of agents that finds research papers, stores them in a vector database and writes structured summaries." width="100%">
+</p>
+
+<p align="center"><b>Built by <a href="https://www.linkedin.com/in/zaidsuhail">Zaid Suhail</a></b>, Applied AI Engineer, London</p>
 
 <div align="center">
-  <img src="media/logo.png" width="80" />
-  
-  <h1>🚀 AI Research Agent Platform</h1>
-  
-  <p>
-    <b>Engineered by <a href="https://linkedin.com/in/zaidsuhail">Muhammad Zaid Suhail</a></b><br>
-    <i>Applied AI & Electrical Engineer</i>
-  </p>
-
-  <p align="center">
-    <img src="/media/repo-banner.png" width="100%" alt="AI Research Agent Banner" />
-  </p>
-
   <a href="https://zaid-ai-research-agent.streamlit.app/">
     <img src="https://img.shields.io/badge/Live_Platform-00f2fe?style=for-the-badge&logo=google-chrome&logoColor=black" />
   </a>
@@ -72,25 +63,25 @@ The platform follows a modular AI system architecture.
 ```
 
 User
-↓
+
 FastAPI API Service
-↓
+
 Agent Orchestrator
-↓
-Search Agent → arXiv API
-↓
+
+Search Agent arXiv API
+
 Document Processing Pipeline
-↓
+
 Embedding Model
-↓
+
 Vector Database (FAISS)
-↓
+
 Retriever
-↓
+
 Large Language Model
-↓
+
 Research Report Generator
-↓
+
 User Response
 
 ```
@@ -124,13 +115,13 @@ Pipeline:
 ```
 
 Paper
-↓
+
 Text Extraction
-↓
+
 Chunking
-↓
+
 Embedding
-↓
+
 Vector Database Storage
 
 ```
@@ -183,15 +174,15 @@ Process:
 ```
 
 User Query
-↓
+
 Embedding
-↓
+
 Vector Similarity Search
-↓
+
 Relevant Knowledge Retrieval
-↓
+
 LLM Reasoning
-↓
+
 Structured Response
 
 ```
